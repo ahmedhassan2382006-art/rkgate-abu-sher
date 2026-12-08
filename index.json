@@ -140,7 +140,7 @@
    "title": "‎⁨معجم المقالات الحسينية ج 1⁩",
    "author": "",
    "type": "dictionary",
-   "bytes": 687703,
+   "bytes": 630969,
    "path": "dictionary/‎⁨معجم المقالات الحسينية ج 1⁩.txt",
    "source_catalog": "https://archive.org/details/1_20240823_20240823_2122",
    "title_source": "catalog"
@@ -347,7 +347,7 @@
    "title": "كتاب فيه الرسالة المعروفة بطوق الحمامة فى الالفة والالاف",
    "author": "\"ابن حزم، علي بن أحمد\"",
    "type": "letters",
-   "bytes": 410596,
+   "bytes": 325717,
    "path": "letters/كتاب فيه الرسالة المعروفة بطوق الحمامة فى الالفة والالاف.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-164757",
    "title_source": "catalog"
@@ -356,7 +356,7 @@
    "title": "كتاب فيه الرسالة المعروفة بطوق الحمامة فى الالفة والالاف",
    "author": "",
    "type": "letters",
-   "bytes": 409608,
+   "bytes": 325880,
    "path": "letters/كتاب فيه الرسالة المعروفة بطوق الحمامة فى الالفة والالاف (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -653,7 +653,7 @@
    "title": "ديوان المفضليات وهى نخبة من قصائد الشعراء المقل لاسلام",
    "author": "\"ابن الأنباري، محمد بن القاسم\"",
    "type": "poetry",
-   "bytes": 2449556,
+   "bytes": 1949548,
    "path": "poetry/ديوان المفضليات وهى نخبة من قصائد الشعراء المقل لاسلام.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-164755",
    "title_source": "catalog"
@@ -671,7 +671,7 @@
    "title": "ديوان المفضليات وهى نخبة من قصائد الشعراء المقل لاسلام",
    "author": "",
    "type": "poetry",
-   "bytes": 2440305,
+   "bytes": 1949678,
    "path": "poetry/ديوان المفضليات وهى نخبة من قصائد الشعراء المقل لاسلام (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -1328,7 +1328,7 @@
    "title": "ديوان السري الرفاء 02",
    "author": "السري الرفاء",
    "type": "poetry",
-   "bytes": 1449036,
+   "bytes": 1367453,
    "path": "poetry/ديوان السري الرفاء 02.txt",
    "source_catalog": "https://archive.org/details/02_20200423_202004",
    "title_source": "catalog"
@@ -1895,7 +1895,7 @@
    "title": "الجسر الذهبى مختارات من الادب النمساوى المعاصر فى والشعر",
    "author": "",
    "type": "poetry",
-   "bytes": 1094219,
+   "bytes": 1064017,
    "path": "poetry/الجسر الذهبى مختارات من الادب النمساوى المعاصر فى والشعر.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -2777,7 +2777,7 @@
    "title": "الموشح فى مآخذ العلماء على الشعراء",
    "author": "\"المرزباني، محمد بن عمران\"",
    "type": "poetry",
-   "bytes": 816703,
+   "bytes": 790272,
    "path": "poetry/الموشح فى مآخذ العلماء على الشعراء.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-170405",
    "title_source": "catalog"
@@ -2804,7 +2804,7 @@
    "title": "الموشح فى مآخذ العلماء على الشعراء",
    "author": "\"المرزباني، محمد بن عمران\"",
    "type": "poetry",
-   "bytes": 809862,
+   "bytes": 784901,
    "path": "poetry/الموشح فى مآخذ العلماء على الشعراء (2).txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-170346",
    "title_source": "catalog"
@@ -2912,7 +2912,7 @@
    "title": "كتاب أسس الشعر العربي الكلاسيكي ايفالد فاجنر",
    "author": "",
    "type": "poetry",
-   "bytes": 741875,
+   "bytes": 625301,
    "path": "poetry/كتاب أسس الشعر العربي الكلاسيكي ايفالد فاجنر.txt",
    "source_catalog": "https://archive.org/details/0253pdf_201912",
    "title_source": "catalog"
@@ -3227,7 +3227,7 @@
    "title": "كتاب المثنوى المعنوى",
    "author": "\"جلال الدين الرومي، محمد بن محمد\"",
    "type": "poetry",
-   "bytes": 640277,
+   "bytes": 542861,
    "path": "poetry/كتاب المثنوى المعنوى.txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-145912",
    "title_source": "catalog"
@@ -4235,7 +4235,7 @@
    "title": "كتاب أشعار أولاد الخلفاء وأخبارهم من كتاب الاوراق للصولي",
    "author": "",
    "type": "poetry",
-   "bytes": 498217,
+   "bytes": 458613,
    "path": "poetry/كتاب أشعار أولاد الخلفاء وأخبارهم من كتاب الاوراق للصولي.txt",
    "source_catalog": "https://archive.org/details/0274pdf_201912",
    "title_source": "catalog"
@@ -4370,7 +4370,7 @@
    "title": "ثلاث كتب فى الاضداد",
    "author": "",
    "type": "poetry",
-   "bytes": 483843,
+   "bytes": 451390,
    "path": "poetry/ثلاث كتب فى الاضداد.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4460,7 +4460,7 @@
    "title": "ثلاث كتب فى الاضداد",
    "author": "",
    "type": "poetry",
-   "bytes": 472696,
+   "bytes": 435953,
    "path": "poetry/ثلاث كتب فى الاضداد (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4505,7 +4505,7 @@
    "title": "ثلاث كتب فى الاضداد",
    "author": "",
    "type": "poetry",
-   "bytes": 469012,
+   "bytes": 436057,
    "path": "poetry/ثلاث كتب فى الاضداد (3).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4595,7 +4595,7 @@
    "title": "كتاب اصول الشعر العربى",
    "author": "",
    "type": "poetry",
-   "bytes": 462251,
+   "bytes": 384826,
    "path": "poetry/كتاب اصول الشعر العربى.txt",
    "source_catalog": "https://archive.org/details/0555pdf_201912",
    "title_source": "catalog"
@@ -4676,7 +4676,7 @@
    "title": "كتاب أصول الشعر العربي",
    "author": "",
    "type": "poetry",
-   "bytes": 459602,
+   "bytes": 382311,
    "path": "poetry/كتاب أصول الشعر العربي.txt",
    "source_catalog": "https://archive.org/details/0290pdf_201912",
    "title_source": "catalog"
@@ -4694,7 +4694,7 @@
    "title": "ثلاث كتب فى الاضداد",
    "author": "",
    "type": "poetry",
-   "bytes": 459111,
+   "bytes": 421944,
    "path": "poetry/ثلاث كتب فى الاضداد (4).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -4793,7 +4793,7 @@
    "title": "كتاب أصول الشعر العربي مرجليوث",
    "author": "",
    "type": "poetry",
-   "bytes": 454424,
+   "bytes": 377182,
    "path": "poetry/كتاب أصول الشعر العربي مرجليوث.txt",
    "source_catalog": "https://archive.org/details/0291pdf...",
    "title_source": "catalog"
@@ -5351,7 +5351,7 @@
    "title": "كتاب الإيناس في علم الأنساب ويليه مختلف القبائل ومؤتلفها",
    "author": "",
    "type": "poetry",
-   "bytes": 415772,
+   "bytes": 383305,
    "path": "poetry/كتاب الإيناس في علم الأنساب ويليه مختلف القبائل ومؤتلفها.txt",
    "source_catalog": "https://archive.org/details/0866pdf_201912",
    "title_source": "catalog"
@@ -5819,7 +5819,7 @@
    "title": "في نظرية الأدب من قضايا الشعر والنثر في النقد العربي القديم الجزء 1 لعثمان موافي",
    "author": "عبدالرزاق",
    "type": "poetry",
-   "bytes": 390272,
+   "bytes": 381994,
    "path": "poetry/في نظرية الأدب من قضايا الشعر والنثر في النقد العربي القديم الجزء 1 لعثمان موافي.txt",
    "source_catalog": "https://archive.org/details/1_20211228_20211228_1658",
    "title_source": "catalog"
@@ -6008,7 +6008,7 @@
    "title": "عثمان بن سند البصري مطالع السعود بطيب أخبار الوالي داود",
    "author": "",
    "type": "poetry",
-   "bytes": 373761,
+   "bytes": 341379,
    "path": "poetry/عثمان بن سند البصري مطالع السعود بطيب أخبار الوالي داود.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -6458,7 +6458,7 @@
    "title": "الأندلس في اقتباس الأنوار واختصار اقتباس الأنوار أبو محمد الرشاطي وابن الخرّاط الإشبيلي P.d.f كتاب 387",
    "author": "",
    "type": "poetry",
-   "bytes": 335662,
+   "bytes": 257633,
    "path": "poetry/الأندلس في اقتباس الأنوار واختصار اقتباس الأنوار أبو محمد الرشاطي وابن الخرّاط الإشبيلي P.d.f كتاب 387.txt",
    "source_catalog": "https://archive.org/details/0410p.d.f387",
    "title_source": "catalog"
@@ -6530,7 +6530,7 @@
    "title": "الاندلس فى اقتباس الانوار وفى اختصار اقتباس الانوار أبو محمد الرشاطي وابن الخرّاط الإشبيلي P.d.f كتاب 385",
    "author": "",
    "type": "poetry",
-   "bytes": 332229,
+   "bytes": 253429,
    "path": "poetry/الاندلس فى اقتباس الانوار وفى اختصار اقتباس الانوار أبو محمد الرشاطي وابن الخرّاط الإشبيلي P.d.f كتاب 385.txt",
    "source_catalog": "https://archive.org/details/0408p.d.f385",
    "title_source": "catalog"
@@ -8519,7 +8519,7 @@
    "title": "غسان كنفاني أدب المقاومة في فلسطين المحتلة 1948 1966",
    "author": "HAMID",
    "type": "poetry",
-   "bytes": 193091,
+   "bytes": 183475,
    "path": "poetry/غسان كنفاني أدب المقاومة في فلسطين المحتلة 1948 1966 (2).txt",
    "source_catalog": "https://archive.org/details/1948-1966",
    "title_source": "catalog"
@@ -16097,7 +16097,7 @@
    "title": "العقد الفريد",
    "author": "\"العريان، محمد سعيد.\"",
    "type": "prose",
-   "bytes": 1374561,
+   "bytes": 1277222,
    "path": "prose/العقد الفريد (9).txt",
    "source_catalog": "https://archive.org/details/AAlexandrina-186192",
    "title_source": "catalog"
@@ -16394,7 +16394,7 @@
    "title": "المكتبة التاريخية اليمنية",
    "author": "",
    "type": "prose",
-   "bytes": 1245244,
+   "bytes": 1214233,
    "path": "prose/المكتبة التاريخية اليمنية.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -16520,7 +16520,7 @@
    "title": "كتاب تحفة الامراء فى تاريخ الوزراء",
    "author": "",
    "type": "prose",
-   "bytes": 1215981,
+   "bytes": 1063753,
    "path": "prose/كتاب تحفة الامراء فى تاريخ الوزراء.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -16601,7 +16601,7 @@
    "title": "كتاب تحفة الامراء فى تاريخ الوزراء",
    "author": "",
    "type": "prose",
-   "bytes": 1204801,
+   "bytes": 1054633,
    "path": "prose/كتاب تحفة الامراء فى تاريخ الوزراء (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -16754,7 +16754,7 @@
    "title": "كتاب المنتخب من مسند عبد بن حميد",
    "author": "",
    "type": "prose",
-   "bytes": 1148652,
+   "bytes": 1105004,
    "path": "prose/كتاب المنتخب من مسند عبد بن حميد.txt",
    "source_catalog": "https://archive.org/details/01041_201802",
    "title_source": "catalog"
@@ -16763,7 +16763,7 @@
    "title": "بلوغ الارب فى معرفة احوال العرب",
    "author": "",
    "type": "prose",
-   "bytes": 1147980,
+   "bytes": 1127916,
    "path": "prose/بلوغ الارب فى معرفة احوال العرب (4).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -16817,7 +16817,7 @@
    "title": "كتاب النقائض نقائض جرير والفرزدق",
    "author": "",
    "type": "prose",
-   "bytes": 1132364,
+   "bytes": 1021285,
    "path": "prose/كتاب النقائض نقائض جرير والفرزدق.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17024,7 +17024,7 @@
    "title": "بلوغ الارب فى معرفة احوال العرب",
    "author": "",
    "type": "prose",
-   "bytes": 1081807,
+   "bytes": 1062985,
    "path": "prose/بلوغ الارب فى معرفة احوال العرب (6).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -17924,7 +17924,7 @@
    "title": "مسائل الإمام أحمد بن حنبل وإسحاق ابن راهويه رواية إسحاق بن منصور الكوسج المروزي",
    "author": "",
    "type": "prose",
-   "bytes": 931367,
+   "bytes": 884200,
    "path": "prose/مسائل الإمام أحمد بن حنبل وإسحاق ابن راهويه رواية إسحاق بن منصور الكوسج المروزي.txt",
    "source_catalog": "https://archive.org/details/13590402253",
    "title_source": "catalog"
@@ -18059,7 +18059,7 @@
    "title": "الآثار الأندلسية الباقية في اسبانيا والبرتغال P.d.f كتاب 259",
    "author": "",
    "type": "prose",
-   "bytes": 911655,
+   "bytes": 867518,
    "path": "prose/الآثار الأندلسية الباقية في اسبانيا والبرتغال P.d.f كتاب 259.txt",
    "source_catalog": "https://archive.org/details/0273p.d.f259",
    "title_source": "catalog"
@@ -18392,7 +18392,7 @@
    "title": "كتاب أثر النقد الإنجليزي في النقاد الرومانسيين في مصر بين الحربين جيهان السادات",
    "author": "",
    "type": "prose",
-   "bytes": 867632,
+   "bytes": 828387,
    "path": "prose/كتاب أثر النقد الإنجليزي في النقاد الرومانسيين في مصر بين الحربين جيهان السادات.txt",
    "source_catalog": "https://archive.org/details/0098pdf_201912",
    "title_source": "catalog"
@@ -19067,7 +19067,7 @@
    "title": "أخبار الأذكياء لأبن الجوزي تحقيق بسام عبد الوهاب الجابي 2003م",
    "author": "",
    "type": "prose",
-   "bytes": 790959,
+   "bytes": 772308,
    "path": "prose/أخبار الأذكياء لأبن الجوزي تحقيق بسام عبد الوهاب الجابي 2003م.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -20273,7 +20273,7 @@
    "title": "الأتراك في مصر وتراثهم الثقافي الجزء 2 أكمل الدين إحسان أوغلي P.d.f كتاب 257",
    "author": "",
    "type": "prose",
-   "bytes": 685923,
+   "bytes": 551205,
    "path": "prose/الأتراك في مصر وتراثهم الثقافي الجزء 2 أكمل الدين إحسان أوغلي P.d.f كتاب 257.txt",
    "source_catalog": "https://archive.org/details/02712p.d.f257",
    "title_source": "catalog"
@@ -20327,7 +20327,7 @@
    "title": "مجلة المجمع العلمى العربى",
    "author": "",
    "type": "prose",
-   "bytes": 684193,
+   "bytes": 670410,
    "path": "prose/مجلة المجمع العلمى العربى (73).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -21416,7 +21416,7 @@
    "title": "الهيلينية في مصر من الإسكندر الأكبر إلى الفتح العربي",
    "author": "",
    "type": "prose",
-   "bytes": 573907,
+   "bytes": 554670,
    "path": "prose/الهيلينية في مصر من الإسكندر الأكبر إلى الفتح العربي.txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -21452,7 +21452,7 @@
    "title": "الرأي العام في القرن الثالث الهجري لعادل محيي الدين الألوسي P.d.f كتاب 828",
    "author": "",
    "type": "prose",
-   "bytes": 569947,
+   "bytes": 553590,
    "path": "prose/الرأي العام في القرن الثالث الهجري لعادل محيي الدين الألوسي P.d.f كتاب 828.txt",
    "source_catalog": "https://archive.org/details/0899p.d.f828",
    "title_source": "catalog"
@@ -21461,7 +21461,7 @@
    "title": "كتاب التاج فى اخلاق الملوك",
    "author": "",
    "type": "prose",
-   "bytes": 569543,
+   "bytes": 529632,
    "path": "prose/كتاب التاج فى اخلاق الملوك (2).txt",
    "source_catalog": "",
    "title_source": "filename"
@@ -21578,7 +21578,7 @@
    "title": "الصحافة الرياضية في العراق ﻿ تاريخ طويل ومحطات مضيئة﻿ 1922 – 2003",
    "author": "",
    "type": "prose",
-   "bytes": 559787,
+   "bytes": 548978,
    "path": "prose/الصحافة الرياضية في العراق ﻿ تاريخ طويل ومحطات مضيئة﻿ 1922 – 2003.txt",
    "source_catalog": "https://archive.org/details/1922-2003",
    "title_source": "catalog"
@@ -21803,7 +21803,7 @@
    "title": "إيليا أبو ماضي ( 1889 1957) دراسات عنه و أشعاره المجهولة جورج ديمتري سليم",
    "author": "",
    "type": "prose",
-   "bytes": 543190,
+   "bytes": 527984,
    "path": "prose/إيليا أبو ماضي ( 1889 1957) دراسات عنه و أشعاره المجهولة جورج ديمتري سليم.txt",
    "source_catalog": "https://archive.org/details/1889-1957",
    "title_source": "catalog"
@@ -22811,7 +22811,7 @@
    "title": "مجلة الباحث - جامعة عمار ثليجي - الأغواط",
    "author": "",
    "type": "prose",
-   "bytes": 477841,
+   "bytes": 462737,
    "path": "prose/مجلة الباحث - جامعة عمار ثليجي - الأغواط.txt",
    "source_catalog": "https://archive.org/details/0042010",
    "title_source": "catalog"
@@ -22964,7 +22964,7 @@
    "title": "Fi Ejaz Ul Quraan",
    "author": "Abdul_qaher_al_jarjani",
    "type": "prose",
-   "bytes": 460821,
+   "bytes": 451888,
    "path": "prose/Fi Ejaz Ul Quraan.txt",
    "source_catalog": "https://archive.org/details/in.ernet.dli.2015.323644",
    "title_source": "catalog"
@@ -23666,7 +23666,7 @@
    "title": "كتاب قواعد البحث العلمي",
    "author": "",
    "type": "prose",
-   "bytes": 401857,
+   "bytes": 315801,
    "path": "prose/كتاب قواعد البحث العلمي.txt",
    "source_catalog": "https://archive.org/details/00101pdf",
    "title_source": "catalog"
@@ -23837,7 +23837,7 @@
    "title": "كتاب المنهاج",
    "author": "",
    "type": "prose",
-   "bytes": 386438,
+   "bytes": 340299,
    "path": "prose/كتاب المنهاج.txt",
    "source_catalog": "https://archive.org/details/00062pdf",
    "title_source": "catalog"
@@ -23936,7 +23936,7 @@
    "title": "دراسات في الأدب العالمي-معالم الأدب العالمي المعاصر- تأليف الدكتور نبيل راغب",
    "author": "نبيل راغب",
    "type": "prose",
-   "bytes": 370635,
+   "bytes": 362700,
    "path": "prose/دراسات في الأدب العالمي-معالم الأدب العالمي المعاصر- تأليف الدكتور نبيل راغب.txt",
    "source_catalog": "https://archive.org/details/1987010400002",
    "title_source": "catalog"
@@ -24035,7 +24035,7 @@
    "title": "الموسوعة الحرة في تاريخ وأدب قبائل آل مرة",
    "author": "فواز الغسلان",
    "type": "prose",
-   "bytes": 360220,
+   "bytes": 351634,
    "path": "prose/الموسوعة الحرة في تاريخ وأدب قبائل آل مرة.txt",
    "source_catalog": "https://archive.org/details/1_20220706_20220706_1345",
    "title_source": "catalog"
